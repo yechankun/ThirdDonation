@@ -1,6 +1,6 @@
 import React from 'react';
-import Clock from '../components/Clock';
-import Footer from '../components/footer';
+import Clock from '../../components/nfts/Clock';
+import Footer from '../../components/footer';
 import { createGlobalStyle } from 'styled-components';
 
 const GlobalStyles = createGlobalStyle`
@@ -21,7 +21,11 @@ const GlobalStyles = createGlobalStyle`
   }
 `;
 
-const Colection = function () {
+/**
+ * NFT의 상세 정보를 보여주는 페이지 컴포넌트
+ * @returns
+ */
+const ItemDetails = function () {
   const [openMenu, setOpenMenu] = React.useState(true);
   const [openMenu1, setOpenMenu1] = React.useState(false);
   const handleBtnClick = () => {
@@ -418,4 +422,4 @@ const Colection = function () {
     </div>
   );
 };
-export default Colection;
+export default ItemDetails;

@@ -20,6 +20,10 @@ const GlobalStyles = createGlobalStyle`
   }
 `;
 
+/**
+ * NFT의 상세 정보를 보여주는 페이지 컴포넌트
+ * @returns
+ */
 const NFTDetail = function () {
   const [openMenu, setOpenMenu] = React.useState(true);
   const [openMenu1, setOpenMenu1] = React.useState(false);
