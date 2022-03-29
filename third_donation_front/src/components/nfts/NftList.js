@@ -4,8 +4,8 @@ import * as selectors from '../../store/selectors';
 import * as actions from '../../store/actions/thunks';
 import { clearNfts, clearFilter } from '../../store/actions';
 import NftCard from './NftCard';
-import NftMusicCard from './NftMusicCard';
 import { shuffleArray } from '../../store/utils';
+// import NftMusicCard from './NftMusicCard';
 
 /**
  * NFT리스트들을 표시하기 위한 컴포넌트
@@ -44,19 +44,9 @@ const NftList = ({ showLoadMore = true, shuffle = false, authorId = null }) => {
   return (
     <div className="row">
       {nfts &&
-        nfts.map((nft, index) =>
-          nft.category === 'music' ? (
-            <NftMusicCard
-              nft={nft}
-              audioUrl={nft.audio_url}
-              key={index}
-              onImgLoad={onImgLoad}
-              height={height}
-            />
-          ) : (
-            <NftCard nft={nft} key={index} onImgLoad={onImgLoad} height={height} />
-          ),
-        )}
+        nfts.map((nft, index) => (
+          <NftCard nft={nft} key={index} onImgLoad={onImgLoad} height={height} />
+        ))}
       {showLoadMore && nfts.length <= 20 && (
         <div className="col-lg-12">
           <div className="spacer-single"></div>
