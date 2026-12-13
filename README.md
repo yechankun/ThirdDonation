@@ -6,9 +6,9 @@
 
 이곳에는 싸피를 대표하는 남자 개발자 **김나박이**(**김**재욱, **김**동주, **yeong**, **박**대언, **이**우철)이 있다!!!!!
 
-![image-20220407224555981](images/image-20220407224555981.png)
+![김나박이](images/team-kim-na-park-lee.png)
 
-![image-20220407224725683](images/image-20220407224725683.png)
+![팀원 소개와 담당 업무](images/team-members-yeong.png)
 
 
 
